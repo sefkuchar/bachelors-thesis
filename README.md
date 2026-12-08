@@ -10,29 +10,6 @@ Version 4 separates two experimental questions:
 
 The implementation retains the FPOF definition from He et al. (2005).
 
-## What's new in v4
-
-- Normal historical transactions contain a dense 5–8-item core from one of eight latent item groups.
-- The default `cross_group` anomaly generator creates transactions from 4–6
-  distinct groups, disrupting the within-group co-occurrence structure.
-- `uniform` mode reproduces the weaker random anomaly generator used in v3,
-  allowing a controlled comparison of anomaly-generation strategies.
-- Apriori mines patterns from historical reference transactions only.
-- CPU and CUDA use the same packed-int64 subset-containment definition.
-- CPU and GPU FPOF scores are compared numerically before benchmark results
-  are accepted.
-- Detection metrics include ROC-AUC, PR-AUC (average precision), precision,
-  recall and F1.
-- The F1 threshold is selected on a validation split; final metrics are
-  calculated on a separate held-out test split.
-- Per-transaction FPOF scores, labels and anomaly types are saved to CSV.
-- Performance and detection-quality results are saved separately.
-
-**Scientific limitation:** these are controlled synthetic distributional
-anomalies, not real fraudulent transactions. Good performance on this dataset
-does not establish real-world fraud-detection effectiveness. Report generator
-assumptions and results transparently.
-
 ## Setup — Windows PowerShell
 
 Use the same Python interpreter that already has CUDA-enabled PyTorch installed.
