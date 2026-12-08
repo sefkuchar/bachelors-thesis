@@ -8,14 +8,7 @@ Version 4 separates two experimental questions:
 2. **Detection quality:** how well FPOF ranks controlled synthetic anomalies
    below normal transactions, evaluated using held-out labels.
 
-The implementation retains the FPOF definition from He et al. (2005):
-
-\[
-FPOF(t)=\frac{\sum_{X\in FPS(D),\ X\subseteq t} support(X)}{|FPS(D)|}.
-\]
-
-Lower FPOF scores indicate more outlier-like transactions. Ground-truth labels
-are never passed to the scoring function or GPU kernel.
+The implementation retains the FPOF definition from He et al. (2005).
 
 ## What's new in v4
 
