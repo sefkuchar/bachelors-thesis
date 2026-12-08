@@ -71,11 +71,3 @@ Each run creates three files under `results/`:
 - Keep the same historical data, support threshold, maximum pattern length,
   test-set size and random seeds when comparing anomaly modes.
 
-## Reproducibility and caveats
-
-The random seed defaults to 42. The history uses that seed; test transactions
-use seed 43; validation/test splitting uses seed 44. Change `--seed` to repeat
-with a different synthetic sample. GPU timings are hardware- and workload-
-dependent. The benchmark does not include historical data generation or Apriori
-mining time because it measures online evaluation against an already-mined
-pattern set.
