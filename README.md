@@ -1,6 +1,4 @@
-# Frequent-pattern GPU matching and FPOF PoC — v4
-
-Version 4 separates two experimental questions:
+# Frequent-pattern GPU matching and FPOF
 
 1. **Computational performance:** how quickly CPU and CUDA evaluate incoming
    transactions against a fixed set of pre-mined frequent patterns and compute
