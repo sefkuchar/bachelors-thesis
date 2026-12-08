@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+results/*.csv
+results/*.json
+
+# personal practice & notes
+moj_kod/
+POZNAMKY.md
+.pytest_cache/
+tests/
+pytest.ini
